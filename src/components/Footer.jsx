@@ -47,12 +47,6 @@ export default function Footer({ t, config, lang = 'en' }) {
                 </a>
               </li>
               <li className="flex min-h-[40px] items-center">
-                {f.direct}:
-                <a href={`tel:${config.contact.directPhone}`} className={`${linkTap} ml-1.5 hover:text-gold-soft`}>
-                  {config.contact.directPhone}
-                </a>
-              </li>
-              <li className="flex min-h-[40px] items-center">
                 {f.email}:
                 <a href={`mailto:${config.contact.email}`} className={`${linkTap} ml-1.5 hover:text-gold-soft`}>
                   {config.contact.email}
@@ -90,6 +84,15 @@ export default function Footer({ t, config, lang = 'en' }) {
               <p className="text-[0.82rem] text-ivory/55">NMLS #{config.company.nmls}</p>
               <p className="text-[0.82rem] text-ivory/55">
                 {f.licensedIn} {config.company.statesLicensed}
+              </p>
+              <p className="text-[0.82rem] text-ivory/75">
+                <a href="https://westcoastcapitalinvestment.com/" className="underline">
+                  {lang === 'zh' ? '全美50个州商业用途房地产投资项目评估' : 'Business-purpose project review in all 50 states'}
+                </a>
+                {' '}{lang === 'zh' ? '具体方案因贷款机构和房产地点而异。' : 'Programs vary by lender and location.'}
+              </p>
+              <p className="text-[0.82rem] text-ivory/75">
+                <a href="https://westcoastcapitalmortgage.com/texas#texas-consumer-notice" className="underline">Texas Consumer Complaint and Recovery Fund Notice</a>
               </p>
             </div>
             <div className="mt-4 space-y-1">

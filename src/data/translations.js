@@ -4,7 +4,7 @@
  * ----------------------------------------------------------------------------
  *  Single source of truth for compliance-sensitive information. Two distinct
  *  entities — never mix their NMLS numbers:
- *    • Company    — West Coast Capital Mortgage  DRE Corp #02440065 · NMLS #2817729
+ *    • Company    — West Coast Capital Mortgage Inc.  DRE Corp #02440065 · NMLS #2817729
  *    • Individual — Anatoliy Kanevsky  CA Real Estate Broker · DRE #01385024 · NMLS #2775380
  * ============================================================================
  */
@@ -14,10 +14,10 @@ export const siteConfig = {
 
   // --- Company (corporate entity) ---
   company: {
-    name: 'West Coast Capital Mortgage',
+    name: 'West Coast Capital Mortgage Inc.',
     dreCorporationLicense: '02440065', // CA DRE Corporation License (California only)
     nmls: '2817729', // Company NMLS (national ID; carries across licensed states)
-    statesLicensed: 'California & Florida', // states the company originates in
+    statesLicensed: 'California, Florida & Texas', // states the company originates in
   },
 
   // --- Individual (founder / broker) ---
@@ -31,7 +31,7 @@ export const siteConfig = {
 
   // --- Contact (placeholders — confirm before publishing) ---
   contact: {
-    officePhone: '310-654-1577',
+    officePhone: '310-686-5053',
     directPhone: '310-686-5053',
     email: 'westccmortgage@gmail.com',
   },
@@ -545,9 +545,9 @@ export const translations = {
         'Clients are not simply receiving a loan quote. They are receiving guidance from someone who understands lending, real estate, development, and complex property decisions — and who can translate that experience into a clear, considered plan.',
       credentialsTitle: 'Credentials & Background',
       credentials: [
-        'Founder, West Coast Capital Mortgage',
+        'Founder, West Coast Capital Mortgage Inc.',
         'California Real Estate Broker',
-        'Designated Officer, West Coast Capital Mortgage',
+        'Designated Officer, West Coast Capital Mortgage Inc.',
         'CEO / Principal, California Residential Development Partners',
         'Decades of experience across residential lending and real estate brokerage',
         'Experience with jumbo, Non-QM, DSCR, bank statement, and self-employed borrowers',
@@ -750,7 +750,7 @@ export const translations = {
       verifyNote: 'verify before publishing',
       equalHousing: 'Equal Housing Opportunity',
       disclosure:
-        'Lunada Bay Mortgage is a marketing website operated by West Coast Capital Mortgage, licensed to conduct mortgage business in California and Florida. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to borrower qualification, credit approval, income, assets, property review, lender guidelines, and underwriting approval. Loan programs, rates, terms, and conditions are subject to change without notice.',
+        'Lunada Bay Mortgage is a marketing website operated by West Coast Capital Mortgage Inc., licensed to conduct mortgage business in California, Florida and Texas. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to borrower qualification, credit approval, income, assets, property review, lender guidelines, and underwriting approval. Loan programs, rates, terms, and conditions are subject to change without notice.',
       rights: 'All rights reserved.',
       privacy: 'Privacy Policy',
       terms: 'Terms of Use',
@@ -1217,9 +1217,9 @@ export const translations = {
         '客户获得的不仅是一份贷款报价，而是来自一位同时精通贷款、房地产、开发及复杂房产决策专业人士的指导——并能将这些经验转化为清晰、周全的方案。',
       credentialsTitle: '资历与背景',
       credentials: [
-        'West Coast Capital Mortgage 创始人',
+        'West Coast Capital Mortgage Inc. 创始人',
         '加州房地产经纪人（Broker）',
-        'West Coast Capital Mortgage 指定负责人（Designated Officer）',
+        'West Coast Capital Mortgage Inc. 指定负责人（Designated Officer）',
         'California Residential Development Partners 首席执行官 / 负责人',
         '数十年住宅贷款与房地产经纪经验',
         '熟悉大额贷款、Non-QM、DSCR、银行流水及自雇借款人方案',
@@ -1422,7 +1422,7 @@ export const translations = {
       verifyNote: '发布前请核实',
       equalHousing: 'Equal Housing Opportunity（平等住房机会）',
       disclosure:
-        'Lunada Bay Mortgage 是由 West Coast Capital Mortgage 运营的市场推广网站；该公司持牌在加州与佛罗里达开展房贷业务。Equal Housing Opportunity。本网站内容不构成贷款承诺。所有贷款均需符合借款人资格、信用审批、收入、资产、房产审核、贷款机构规定及最终承保审批。贷款项目、利率、条款和条件可能随时变更，恕不另行通知。',
+        'Lunada Bay Mortgage 是由 West Coast Capital Mortgage Inc. 运营的市场推广网站；该公司持牌在加州、佛罗里达州与德克萨斯州开展房贷业务。Equal Housing Opportunity。本网站内容不构成贷款承诺。所有贷款均需符合借款人资格、信用审批、收入、资产、房产审核、贷款机构规定及最终承保审批。贷款项目、利率、条款和条件可能随时变更，恕不另行通知。',
       rights: '版权所有。',
       privacy: '隐私政策',
       terms: '使用条款',

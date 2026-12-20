@@ -4,9 +4,9 @@
  * Company facts mirror siteConfig / the footer; keep them in sync.
  */
 const OPERATOR_EN =
-  'This website, Lunada Bay Mortgage (lunadabaymortgage.com), is operated by West Coast Capital Mortgage — CA DRE Corporation License #02440065, NMLS #2817729 — 150 E Olive Ave, Unit 112, Burbank, CA 91502.'
+  'This website, Lunada Bay Mortgage (lunadabaymortgage.com), is operated by West Coast Capital Mortgage Inc. — CA DRE Corporation License #02440065, NMLS #2817729 — 150 E Olive Ave, Unit 112, Burbank, CA 91502.'
 const OPERATOR_ZH =
-  '本网站 Lunada Bay Mortgage（lunadabaymortgage.com）由 West Coast Capital Mortgage 运营——CA DRE 公司牌照 #02440065，NMLS #2817729——地址：150 E Olive Ave, Unit 112, Burbank, CA 91502。'
+  '本网站 Lunada Bay Mortgage（lunadabaymortgage.com）由 West Coast Capital Mortgage Inc. 运营——CA DRE 公司牌照 #02440065，NMLS #2817729——地址：150 E Olive Ave, Unit 112, Burbank, CA 91502。'
 
 export const LEGAL_UPDATED = '2026-11-25'
 
@@ -15,7 +15,7 @@ export const legalPages = {
     en: {
       title: 'Privacy Policy | Lunada Bay Mortgage',
       description:
-        'How Lunada Bay Mortgage, operated by West Coast Capital Mortgage, handles information you send through this website.',
+        'How Lunada Bay Mortgage, operated by West Coast Capital Mortgage Inc., handles information you send through this website.',
       h1: 'Privacy Policy',
       updated: 'Last updated: November 25, 2026',
       sections: [
@@ -43,24 +43,24 @@ export const legalPages = {
         {
           h: 'California residents',
           p: [
-            'If you live in California, you may ask us for access to the personal information we hold about you, or ask us to delete it, by calling (310) 654-1577 or emailing westccmortgage@gmail.com.',
+            'If you live in California, you may ask us for access to the personal information we hold about you, or ask us to delete it, by calling (310) 686-5053 or emailing westccmortgage@gmail.com.',
           ],
         },
         {
           h: 'Our full policy',
           p: [
-            'West Coast Capital Mortgage’s full privacy policy is at [westcoastcapitalmortgage.com/privacy-policy](https://westcoastcapitalmortgage.com/privacy-policy).',
+            'West Coast Capital Mortgage Inc.’s full privacy policy is at [westcoastcapitalmortgage.com/privacy-policy](https://westcoastcapitalmortgage.com/privacy-policy).',
           ],
         },
         {
           h: 'Contact',
-          p: ['West Coast Capital Mortgage, 150 E Olive Ave, Unit 112, Burbank, CA 91502 · (310) 654-1577 · westccmortgage@gmail.com'],
+          p: ['West Coast Capital Mortgage Inc., 150 E Olive Ave, Unit 112, Burbank, CA 91502 · (310) 686-5053 · westccmortgage@gmail.com'],
         },
       ],
     },
     zh: {
       title: '隐私政策 | Lunada Bay Mortgage',
-      description: '说明由 West Coast Capital Mortgage 运营的 Lunada Bay Mortgage 如何处理您通过本网站提交的信息。',
+      description: '说明由 West Coast Capital Mortgage Inc. 运营的 Lunada Bay Mortgage 如何处理您通过本网站提交的信息。',
       h1: '隐私政策',
       updated: '最后更新：2026 年 11 月 25 日',
       sections: [
@@ -88,18 +88,18 @@ export const legalPages = {
         {
           h: '加州居民',
           p: [
-            '如果您居住在加州，您可以致电 (310) 654-1577 或发送邮件至 westccmortgage@gmail.com，要求查阅我们持有的您的个人信息，或要求删除这些信息。',
+            '如果您居住在加州，您可以致电 (310) 686-5053 或发送邮件至 westccmortgage@gmail.com，要求查阅我们持有的您的个人信息，或要求删除这些信息。',
           ],
         },
         {
           h: '完整政策',
           p: [
-            'West Coast Capital Mortgage 的完整隐私政策见 [westcoastcapitalmortgage.com/privacy-policy](https://westcoastcapitalmortgage.com/privacy-policy)。',
+            'West Coast Capital Mortgage Inc. 的完整隐私政策见 [westcoastcapitalmortgage.com/privacy-policy](https://westcoastcapitalmortgage.com/privacy-policy)。',
           ],
         },
         {
           h: '联系方式',
-          p: ['West Coast Capital Mortgage，150 E Olive Ave, Unit 112, Burbank, CA 91502 · (310) 654-1577 · westccmortgage@gmail.com'],
+          p: ['West Coast Capital Mortgage Inc.，150 E Olive Ave, Unit 112, Burbank, CA 91502 · (310) 686-5053 · westccmortgage@gmail.com'],
         },
       ],
     },
@@ -138,7 +138,7 @@ export const legalPages = {
         {
           h: 'Our full terms',
           p: [
-            'West Coast Capital Mortgage’s terms are also published at [westcoastcapitalmortgage.com/terms.html](https://westcoastcapitalmortgage.com/terms.html).',
+            'West Coast Capital Mortgage Inc.’s terms are also published at [westcoastcapitalmortgage.com/terms.html](https://westcoastcapitalmortgage.com/terms.html).',
           ],
         },
       ],
@@ -174,7 +174,7 @@ export const legalPages = {
         {
           h: '完整条款',
           p: [
-            'West Coast Capital Mortgage 的条款也发布于 [westcoastcapitalmortgage.com/terms.html](https://westcoastcapitalmortgage.com/terms.html)。',
+            'West Coast Capital Mortgage Inc. 的条款也发布于 [westcoastcapitalmortgage.com/terms.html](https://westcoastcapitalmortgage.com/terms.html)。',
           ],
         },
       ],
