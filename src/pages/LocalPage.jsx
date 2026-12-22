@@ -57,13 +57,13 @@ export default function LocalPage() {
     ? {
         label: '2027 年高成本地区贷款上限',
         amount: '$1,283,100',
-        body: 'FHFA 于 2026 年 11 月 24 日公布 2027 年合规贷款上限：基准上限 $855,400，高成本地区上限 $1,283,100。洛杉矶县在 2026 年处于高成本上限（$1,249,125）；该县 2027 年的具体上限请在 FHFA 地图上核实。一单元房产的贷款金额超过该县的合规贷款上限（2027 年高成本地区最高为 $1,283,100）即进入大额贷款（Jumbo）范围。实际资格、首付、储备金及条款取决于借款人情况、房产、占用性质和贷款机构规定。',
+        body: 'FHFA 于 2026 年 11 月 24 日公布 2027 年合规贷款上限：基准上限 $855,400，高成本地区上限 $1,283,100。洛杉矶县 2027 年一单元房产的上限为 $1,283,100（2026 年为 $1,249,125）。一单元房产的贷款金额超过该县的合规贷款上限（2027 年高成本地区最高为 $1,283,100）即进入大额贷款（Jumbo）范围。实际资格、首付、储备金及条款取决于借款人情况、房产、占用性质和贷款机构规定。',
         source: '在 FHFA 地图上查看合规贷款上限',
       }
     : {
         label: '2027 high-cost ceiling',
         amount: '$1,283,100',
-        body: 'FHFA, announced Nov 24, 2026: the 2027 baseline limit is $855,400 and the high-cost ceiling is $1,283,100. Los Angeles County was at the high-cost ceiling in 2026 ($1,249,125); confirm the county’s 2027 limit on FHFA’s map. A loan above the county’s conforming limit (up to $1,283,100 in 2027 in high-cost areas) is jumbo territory. Actual eligibility, down payment, reserves, and terms depend on the borrower, property, occupancy, and lender guidelines.',
+        body: 'FHFA, announced Nov 24, 2026: the 2027 baseline limit is $855,400 and the high-cost ceiling is $1,283,100. Los Angeles County’s 2027 one-unit limit is $1,283,100, up from $1,249,125 in 2026. A loan above the county’s conforming limit (up to $1,283,100 in 2027 in high-cost areas) is jumbo territory. Actual eligibility, down payment, reserves, and terms depend on the borrower, property, occupancy, and lender guidelines.',
         source: 'FHFA conforming loan limits map',
       }
   const seoTitle = c.title
